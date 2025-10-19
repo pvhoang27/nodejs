@@ -1,15 +1,11 @@
-// const add = require('./add.js')
+const SuperHero = require("./super-hero");
 
+const batman = new SuperHero("Batman");
+console.log(batman.getName()); // Output: Batman
 
-// console.log("hello")
+batman.setName("The Dark Knight");
 
-// const sum = add(20,30);
-// const sum2 = add(100,200);
+console.log(batman.getName()); // Output: The Dark Knight
 
-// console.log(sum2);
-// console.log(sum); 
-
-
-
-require("./batman.js");
-require("./superman.js");
+const superman = new SuperHero("Superman");
+console.log(superman.getName()); // Output: Superman
